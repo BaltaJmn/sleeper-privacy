@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleeper privacy policy</title>
+<meta name="description" content="Privacy policy of Sleeper, the sleep cycle alarm for Android and iOS.">
+<style>
+  :root {
+    --ground: #0C0D0E; --frame: #151719; --rule: #2A2D31;
+    --paint: #ECE9E1; --steel: #9A9EA3; --amber: #E8A33D;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--ground); color: var(--paint);
+    font: 17px/1.6 "Sofia Sans Condensed", "Roboto Condensed", "Arial Narrow", system-ui, sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 80px; }
+  .mark { display: flex; align-items: center; gap: 10px; letter-spacing: .24em; font-weight: 700; }
+  .mark::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--amber); }
+  nav { margin: 24px 0 8px; display: flex; gap: 16px; }
+  nav a { color: var(--amber); }
+  h1 { font-size: 34px; line-height: 1.15; margin: 40px 0 6px; }
+  h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--steel); margin: 36px 0 8px; font-weight: 600; }
+  p, li { color: var(--paint); }
+  .meta { color: var(--steel); margin: 0 0 24px; }
+  .short { background: var(--frame); border: 1px solid var(--rule); border-radius: 8px; padding: 16px 20px; }
+  a { color: var(--amber); }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 64px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">SLEEPER</div>
+  <nav><a href="#en">English</a><a href="#es">Español</a></nav>
+
+  <section id="en" lang="en">
+    <h1>Privacy policy</h1>
+    <p class="meta">Last updated: 8 October 2026</p>
+
+    <p class="short">Sleeper has no account and no server. The developer collects nothing about you: no name, no email, no location, no health data, no analytics and no ads. Your settings stay on your phone. The only thing that ever leaves it is what a purchase needs, described below.</p>
+
+    <h2>Who is responsible</h2>
+    <p>Sleeper is made by BaltaJmn, an individual developer. Contact: <a href="mailto:baltajmn@gmail.com">baltajmn@gmail.com</a>.</p>
+
+    <h2>What stays on your phone</h2>
+    <p>Sleeper remembers the mode you last used, the time you want to get up, your own rhythm (minutes to fall asleep and length of a cycle, if you set them) and whether Pro is unlocked. It keeps them in the app's private storage; on iPhone, in a storage area shared only with Sleeper's own widget. Uninstalling the app deletes them.</p>
+    <p>Your phone's own backup can include this storage: Android's backup to your Google account, or your iPhone's iCloud or computer backup. Those are run by Google and Apple under your account and your settings, not by Sleeper.</p>
+
+    <h2>Alarms</h2>
+    <p>When you tap a time, Sleeper asks the system to create an alarm with that time and a short label. On Android it goes to your clock app through the standard alarm request; on iPhone, to the system alarms (AlarmKit) or, on older iOS versions, to a local notification. The alarm lives in your clock or your system from then on. While the app is open, Sleeper keeps the time and the system's identifier of the alarms it created, only so a second tap can remove them. Nothing about your alarms is sent anywhere.</p>
+
+    <h2>Purchases</h2>
+    <p>Sleeper Pro is a one-time purchase handled by Google Play or the App Store; Sleeper never sees your payment details. To check that Pro is unlocked, the app uses RevenueCat, a purchase-verification service. When the app starts, the RevenueCat library contacts its servers with a random identifier created for this install (not linked to your name or account), the receipt of any Sleeper purchase, and technical data such as the app version, the operating system, the store country and the IP address the request comes from. RevenueCat's own policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+    <p>To access or delete that purchase data, write to <a href="mailto:baltajmn@gmail.com">baltajmn@gmail.com</a> with the store order number. We can only find your records with it, precisely because Sleeper holds nothing that identifies you. Everything else is on your phone: uninstalling the app erases it.</p>
+
+    <h2>Permissions</h2>
+    <p>On Android, Sleeper asks to set alarms in your clock app, and has network access only for the purchase check above. On iPhone, the first time you tap a time, the system asks whether Sleeper may schedule alarms (iOS 26.1 and later) or send notifications (earlier versions); without that permission no alarm is created. The other permissions in the listing (boot completed, wake lock, foreground service, network state) come from Android libraries that keep the home screen widget up to date and run the purchase check. Sleeper does not use your location, contacts, camera, microphone, photos, motion sensors or health data, and does not track your sleep.</p>
+
+    <h2>Children</h2>
+    <p>Sleeper is not directed at children under 13. It collects no personal data from anyone, children included.</p>
+
+    <h2>Not medical advice</h2>
+    <p>Sleeper does arithmetic on sleep cycles of about 90 minutes. It is not a medical device and does not diagnose or treat anything.</p>
+
+    <h2>Changes</h2>
+    <p>If what the app does with data changes, this page changes first, with a new date at the top.</p>
+  </section>
+
+  <hr>
+
+  <section id="es" lang="es">
+    <h1>Política de privacidad</h1>
+    <p class="meta">Última actualización: 8 de octubre de 2026</p>
+
+    <p class="short">Sleeper no tiene cuenta ni servidor. El desarrollador no recoge nada sobre ti: ni nombre, ni correo, ni ubicación, ni datos de salud, ni analítica, ni anuncios. Tus ajustes se quedan en tu teléfono. Lo único que sale de él es lo que necesita una compra, y se cuenta más abajo.</p>
+
+    <h2>Quién es el responsable</h2>
+    <p>Sleeper lo hace BaltaJmn, desarrollador particular. Contacto: <a href="mailto:baltajmn@gmail.com">baltajmn@gmail.com</a>.</p>
+
+    <h2>Lo que se queda en tu teléfono</h2>
+    <p>Sleeper recuerda el último modo que usaste, la hora a la que te quieres levantar, tu propio ritmo (los minutos que tardas en dormirte y lo que dura un ciclo, si los cambiaste) y si Pro está desbloqueado. Lo guarda en el almacenamiento privado de la app; en el iPhone, en un espacio compartido solo con el widget de Sleeper. Al desinstalar la app se borra.</p>
+    <p>La copia de seguridad de tu teléfono puede incluir ese almacenamiento: la de Android en tu cuenta de Google, o la de iCloud o del ordenador en el iPhone. Esas copias las hacen Google y Apple con tu cuenta y tus ajustes, no Sleeper.</p>
+
+    <h2>Alarmas</h2>
+    <p>Cuando tocas una hora, Sleeper le pide al sistema que cree una alarma con esa hora y una etiqueta corta. En Android va a tu app de reloj por la petición estándar de alarmas; en el iPhone, a las alarmas del sistema (AlarmKit) o, en versiones antiguas de iOS, a una notificación local. Desde ese momento la alarma vive en tu reloj o en el sistema. Mientras la app está abierta, Sleeper guarda la hora y el identificador que da el sistema a las alarmas que creó, solo para que un segundo toque pueda quitarlas. Nada de tus alarmas se envía a ningún sitio.</p>
+
+    <h2>Compras</h2>
+    <p>Sleeper Pro es una compra única que gestiona Google Play o la App Store; Sleeper nunca ve tus datos de pago. Para comprobar que Pro está desbloqueado, la app usa RevenueCat, un servicio de verificación de compras. Al abrirse la app, la biblioteca de RevenueCat contacta con sus servidores con un identificador aleatorio creado para esta instalación (no ligado a tu nombre ni a tu cuenta), el recibo de cualquier compra de Sleeper y datos técnicos como la versión de la app, el sistema operativo, el país de la tienda y la dirección IP desde la que llega la petición. La política de RevenueCat: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</p>
+    <p>Para consultar o borrar esos datos de compra, escribe a <a href="mailto:baltajmn@gmail.com">baltajmn@gmail.com</a> con el número de pedido de la tienda. Solo con él podemos encontrar tus registros, precisamente porque Sleeper no guarda nada que te identifique. Todo lo demás está en tu teléfono: al desinstalar la app se borra.</p>
+
+    <h2>Permisos</h2>
+    <p>En Android, Sleeper pide poner alarmas en tu app de reloj, y usa la red solo para la comprobación de compra de arriba. En el iPhone, la primera vez que tocas una hora, el sistema pregunta si Sleeper puede programar alarmas (iOS 26.1 y posteriores) o enviar notificaciones (versiones anteriores); sin ese permiso no se crea ninguna alarma. Los demás permisos de la ficha (arranque completado, mantener activo, servicio en primer plano, estado de la red) vienen de bibliotecas de Android que mantienen al día el widget de la pantalla de inicio y hacen la comprobación de compra. Sleeper no usa tu ubicación, contactos, cámara, micrófono, fotos, sensores de movimiento ni datos de salud, y no mide tu sueño.</p>
+
+    <h2>Menores</h2>
+    <p>Sleeper no está dirigida a menores de 13 años. No recoge datos personales de nadie, menores incluidos.</p>
+
+    <h2>No es consejo médico</h2>
+    <p>Sleeper hace cuentas con ciclos de sueño de unos 90 minutos. No es un dispositivo médico y no diagnostica ni trata nada.</p>
+
+    <h2>Cambios</h2>
+    <p>Si cambia lo que la app hace con los datos, esta página cambia antes, con fecha nueva arriba.</p>
+  </section>
+</main>
+</body>
+</html>
